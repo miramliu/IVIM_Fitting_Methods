@@ -59,7 +59,7 @@ function IVIM_maps = RunIVIM_Algos(dicompath,dicom)
 
     % now also make a brain mask from b=1000
     b_ind = 11; % the bvalue index for b=1000
-    brainMask = segmentBrain_IVIM(double(DicomStack),b_ind);
+    brainMask = segmentBrain_IVIM_map(double(DicomStack),b_ind);
 
     % now save them
     save ([dicompath, 'brainmask'], 'brainMask')
