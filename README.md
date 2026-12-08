@@ -2,7 +2,7 @@
 Different bi-exponential fit methods for IVIM signal. 
 
 ## TLDR: 
-To run: 
+To run: \
 \>> dicom_path = path/to/dicom \
 \>> dicom = name_of_dicom \
 \>> IVIM_maps = RunIVIM_Algos(dicom_path, dicom)
@@ -17,8 +17,8 @@ RunIVIM_Algos:
 - It does not perform any smoothing or averaging beyond averaging across different diffusion directions
 - Multiple the maps by the brain mask if you want them applied.
 - To run: 
-\>> dicom_path = path/to/dicom
-\>> dicom = name_of_dicom
+\>> dicom_path = path/to/dicom \
+\>> dicom = name_of_dicom \
 \>> IVIM_maps = RunIVIM_Algos(dicom_path, dicom)
 
 \It creates a nx by ny by nz by 6 volume of images with 3D volumes for f, D, Dstar, SSE, rsq, and adj_rsq and it saves it in the same folder as the dicom. 
