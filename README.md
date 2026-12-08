@@ -1,6 +1,15 @@
 # IVIM_Fitting_Methods
 Different bi-exponential fit methods for IVIM signal. 
 
+## TLDR: 
+To run: 
+>> dicom_path = path/to/dicom
+>> dicom = name_of_dicom
+>> IVIM_maps = RunIVIM_Algos(dicom_path, dicom)
+
+It creates a nx by ny by nz by 6 volume of images with 3D volumes for f, D, Dstar, SSE, rsq, and adj_rsq and it saves it in the same folder as the dicom.
+
+## Details
 
 RunIVIM_Algos:
 - overall function that gets a stack of dicoms and processes it into a volume of IVIM parameters, and also creates a brain mask.
